@@ -14,19 +14,19 @@ permissions:
 
 jobs:
   validate-organization:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: Organization Module Validation
     with:
       working-directory: examples/basic
 
   validate-delegation:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: Delegation Module Validation
     with:
       working-directory: modules/delegation
 
   validate-service-quotas:
-    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@be14050344caa4d28d539a84ce4e70980654ddcd # main
+    uses: appvia/appvia-cicd-workflows/.github/workflows/terraform-module-validation.yml@513827cf6d6be6b1cf8c979b385d969aa8e39be1 # main
     name: Service Quotas Module Validation
     with:
       working-directory: modules/service_quotas
